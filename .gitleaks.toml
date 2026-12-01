@@ -1,0 +1,6 @@
+# Gitleaks configuration for EchoMuse.
+# Extends the default rule set. Do not add allowlists that hide real secrets.
+title = "EchoMuse"
+
+[extend]
+useDefault = true
